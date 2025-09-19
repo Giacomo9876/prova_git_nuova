@@ -1,0 +1,1 @@
+print("Benvenuto nel file di test.py")
